@@ -207,3 +207,76 @@ footer h2 {
     grid-template-columns: 1fr;
   }
 }
+
+/* BIA LUXURY PRODUCT COLLECTION */
+
+.product {
+  background: #10110f;
+  padding: 12px;
+  border: 1px solid #242820;
+  transition: .4s ease;
+}
+
+.product:hover {
+  border-color: #c9aa70;
+  transform: translateY(-5px);
+}
+
+.product-image {
+  position: relative;
+  overflow: hidden;
+  min-height: 360px;
+  background:
+    radial-gradient(ellipse at center, #254633 0%, #101c14 45%, #080908 100%);
+}
+
+.product-image span {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 65px;
+  letter-spacing: 8px;
+  color: #c9aa70;
+  opacity: .8;
+}
+
+.product button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 15px;
+  background: #c9aa70;
+  color: #080908;
+  border: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.product select {
+  background: #080908;
+  color: white;
+  border: 1px solid #555;
+  padding: 10px;
+  margin-top: 10px;
+  width: 100%;
+}
+
+#currency {
+  background: #10110f;
+  color: #c9aa70;
+  border: 1px solid #c9aa70;
+  padding: 12px;
+  margin: 15px;
+}
+
+#cart-section {
+  padding: 40px 6%;
+  background: #101b14;
+  color: white;
+}
+
+#cart-section button {
+  padding: 15px 25px;
+  background: #c9aa70;
+  border: none;
+  cursor: pointer;
+}
+
